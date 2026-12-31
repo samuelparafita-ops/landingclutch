@@ -16,8 +16,9 @@ Para verla en local: `python3 -m http.server 8000` y abre http://localhost:8000.
 ## Antes de publicar
 
 - [ ] Poner el VSL en su hueco.
-- [ ] Completar los campos marcados en amarillo en las páginas legales: NIF y proveedor de alojamiento. Comprobar si hace falta la calle en el domicilio.
+- [ ] Completar los campos marcados en amarillo en las páginas legales: NIF. Comprobar si hace falta la calle en el domicilio.
 - [ ] Pasar `og:image` a una dirección completa (`https://tu-dominio/assets/img/compartir.jpg`): LinkedIn y WhatsApp la necesitan para mostrar la vista previa.
+- [ ] Pasar Vercel al plan Pro: el plan Hobby no permite uso comercial. Si se cambia de alojamiento, actualizar el apartado 5 de `privacidad.html`.
 - [ ] Revisar los textos legales con un profesional.
 - [ ] Si se añade analítica o el píxel de Meta, pedir consentimiento antes y actualizar la política de privacidad.
 
