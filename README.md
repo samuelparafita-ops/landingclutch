@@ -19,3 +19,7 @@ Para verla en local: `python3 -m http.server 8000` y abre http://localhost:8000.
 - [ ] Pasar `og:image` a una dirección completa (`https://tu-dominio/assets/img/compartir.jpg`): LinkedIn y WhatsApp la necesitan para mostrar la vista previa.
 - [ ] Revisar los textos legales con un profesional.
 - [ ] Si se añade analítica o el píxel de Meta, pedir consentimiento antes y actualizar la política de privacidad.
+
+## Herramientas gratis
+
+`herramientas/` es una copia de https://clutch-herramientas.vercel.app y de la calculadora de asimetría (repositorio clutchharness, PR 31 y 29). Los cálculos y los textos son los mismos. Cambian la cabecera, el pie, los botones (`herramientas/marco.css`), las tipografías, que ya no se piden a Google, y los días de prueba. `herramientas/index.html` usa `css/estilos.css`. Los días se editan en `herramientas/base.js` (`DIAS_PRUEBA`) y en `herramientas/asimetria/index.html`.
