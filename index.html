@@ -39,15 +39,20 @@
 </div>
 <div class="pantalla">
 <div class="marco">
-<!-- VSL: para cambiarlo, sustituye estos dos archivos y sus portadas en assets/video -->
-<video id="vsl" controls playsinline preload="none" poster="assets/video/poster-horizontal.webp" aria-label="Clutch por dentro: avisos, ficha del atleta, carga, semana y biblioteca de ejercicios">
-<source src="assets/video/vsl-vertical.mp4" type="video/mp4" media="(max-width:759px)">
-<source src="assets/video/vsl-horizontal.mp4" type="video/mp4">
+<!-- HUECO DEL VSL. Cuando esté el vídeo:
+     1. Guarda vsl-horizontal.mp4 (16:9) y vsl-vertical.mp4 (4:5, móvil) en assets/vsl.
+     2. Borra este <picture> y saca del comentario el bloque de abajo. -->
+<picture><source media="(max-width:759px)" srcset="assets/vsl/portada-vertical.webp" width="864" height="1080"><img src="assets/vsl/portada-horizontal.webp" width="1600" height="900" fetchpriority="high" alt="Así es Clutch por dentro: panel de avisos con los atletas que necesitan atención por carga, adherencia, wellness, formularios y dolor"></picture>
+<!-- VSL
+<video id="vsl" controls playsinline preload="none" poster="assets/vsl/portada-horizontal.webp" aria-label="Vídeo de presentación de Clutch">
+<source src="assets/vsl/vsl-vertical.mp4" type="video/mp4" media="(max-width:759px)">
+<source src="assets/vsl/vsl-horizontal.mp4" type="video/mp4">
 </video>
-<button class="reproducir" id="reproducir" type="button" aria-label="Ver Clutch por dentro, 29 segundos" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l18 10L4 22z"/></svg></span></button>
+<button class="reproducir" id="reproducir" type="button" aria-label="Ver el vídeo de Clutch" hidden><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 2l18 10L4 22z"/></svg></span></button>
 <div class="fin" id="fin" hidden><p>Ahora, con tus atletas.</p><a class="boton" href="https://wa.link/xaqfqd" target="_blank" rel="noopener">Pide tu prueba gratis<span class="oculto"> (se abre WhatsApp)</span></a><button type="button" id="repetir">Ver otra vez</button></div>
+-->
 </div>
-<div class="tira"><span><strong>Clutch por dentro</strong>, en 29 segundos</span><span>Lanzamiento previsto: semana del <strong>21 de enero de 2027</strong></span></div>
+<div class="tira"><span><strong>Clutch por dentro:</strong> el panel de avisos</span><span>Lanzamiento previsto: semana del <strong>21 de enero de 2027</strong></span></div>
 </div>
 </div></section>
 

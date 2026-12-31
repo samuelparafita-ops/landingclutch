@@ -20,12 +20,12 @@ if (reloj) {
   pintar();
 }
 
-// Vídeo: botón grande para empezar y llamada a la acción al terminar.
+// Vídeo (se activa cuando el VSL está en index.html): botón grande para empezar y llamada a la acción al terminar.
 const video = $("vsl");
 if (video) {
   const boton = $("reproducir"), fin = $("fin");
   // El navegador elige vídeo vertical u horizontal por el ancho; la portada se elige aquí.
-  if (matchMedia("(max-width:759px)").matches) video.poster = "assets/video/poster-vertical.webp";
+  if (matchMedia("(max-width:759px)").matches) video.poster = "assets/vsl/portada-vertical.webp";
   video.controls = false;
   boton.hidden = false;
   const empezar = () => {

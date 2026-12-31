@@ -61,6 +61,8 @@ a:hover{text-decoration-color:var(--estrella)}
 .gancho{display:grid;gap:26px;justify-items:start}
 .pantalla{margin-top:clamp(32px,3.4vw,48px);border:1px solid #3a3a3a;border-radius:14px;overflow:hidden;background:#000}
 .marco{position:relative;aspect-ratio:4/5}
+.marco picture{display:block;height:100%}
+.marco img{width:100%;height:100%;object-fit:cover}
 .marco video{width:100%;height:100%;object-fit:contain;background:#000}
 .reproducir,.fin{position:absolute;inset:0;display:grid;place-items:center;border:0;background:none;color:#fff;font:inherit}
 .reproducir{cursor:pointer;background:rgb(0 0 0/.36);transition:background .3s}
