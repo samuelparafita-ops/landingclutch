@@ -1,0 +1,37 @@
+/* Cabecera, titular, botones y pie de las herramientas. Mismos valores que css/estilos.css.
+   Se carga después de base.css (o de los estilos propios de la calculadora de asimetría). */
+:root{--degradado:linear-gradient(100deg,#ff3734,#ff8f4c);scrollbar-color:#555 #000}
+::selection{background:#ff5343;color:#000}
+.caja{width:min(100% - 2*max(16px,3vw),1240px);max-width:1240px;margin-inline:auto}
+.oculto{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.salto{position:fixed;left:16px;top:-80px;z-index:30;background:#fff;color:#000;padding:12px 18px;border-radius:6px}
+.salto:focus{top:14px}
+
+/* La cabecera no se queda fija: en móvil taparía el resultado. */
+.cabecera{border-bottom:1px solid #262626}
+.cabecera .caja{display:flex;align-items:center;gap:clamp(14px,2.4vw,36px);height:72px}
+.cabecera .logo{margin-right:auto;flex:none;padding:8px 0}
+.cabecera .logo img{display:block;width:124px;height:auto}
+.cabecera nav a{display:block;padding:10px 0;font-size:15px;color:var(--m);text-decoration:none}
+.cabecera nav a:hover{color:#fff}
+.boton{display:inline-flex;align-items:center;min-height:44px;padding:10px 20px;border-radius:999px;background:var(--degradado);color:#000;font-size:15px;font-weight:700;line-height:1.2;text-decoration:none;white-space:nowrap}
+.boton:hover{filter:brightness(1.12)}
+@media(max-width:479px){.cabecera .logo img{width:92px}.boton{padding:10px 15px;font-size:14px}}
+
+.intro{padding-block:clamp(28px,4vw,52px) clamp(24px,3vw,36px)}
+.intro h1{font-size:clamp(34px,5.2vw,64px);line-height:1;letter-spacing:-.04em;max-width:18ch;margin-bottom:16px}
+.intro p{font-size:clamp(17px,1.4vw,19px);margin:0}
+
+.b{border:0;border-radius:999px;background:var(--degradado);font-weight:700;padding:10px 22px}
+.b:hover{filter:brightness(1.12)}
+.b:disabled{background:#333;color:#a6a6a6;filter:none;cursor:not-allowed}
+.cta .b:hover{filter:none;background:#262626}
+button:not(.b):hover{border-color:#fff}
+
+.lectura{padding-block:clamp(28px,4vw,48px) clamp(48px,6vw,80px)}
+.pie{border-top:1px solid #262626;padding:48px 0 56px;font-size:15px;color:var(--m)}
+.pie .caja{display:flex;flex-wrap:wrap;gap:24px 48px;align-items:center}
+.pie img{width:150px;height:auto;margin-right:auto}
+.pie ul{display:flex;flex-wrap:wrap;gap:6px 28px;margin:0;padding:0;list-style:none}
+.pie a{display:inline-block;padding:10px 0;color:inherit;text-underline-offset:.2em}
+.pie .nota{flex-basis:100%;max-width:90ch;font-size:14px;margin:0}
