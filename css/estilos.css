@@ -182,13 +182,22 @@ figcaption{padding:12px 16px;font-size:.875rem;line-height:1.5;color:var(--plata
 .herramientas{background:var(--papel);color:var(--tinta);color-scheme:light}
 .herramientas .entrada,.herramientas .cierre p{color:var(--tinta-2)}
 .herramientas .cabeza{display:grid;gap:24px}
-.herramientas ul{margin-top:clamp(36px,4vw,60px);border-top:2px solid #000}
-.herramientas li a{display:grid;gap:4px 40px;padding:18px 0;border-bottom:1px solid #b9b9b9;text-decoration:none;transition:padding .5s var(--salida),background .2s}
+.herramientas ul{display:grid;gap:14px;margin-top:clamp(36px,4vw,60px)}
+.herramientas li a{display:grid;grid-template-columns:auto 1fr;gap:4px 18px;align-content:start;height:100%;padding:20px;background:#fff;border:1px solid #cfcfcf;border-radius:14px;text-decoration:none;transition:border-color .2s}
+.herramientas li img{grid-row:span 2;width:48px;height:48px}
 .herramientas li p{color:var(--tinta-2)}
-.herramientas li a:hover{background:#fff;padding-inline:20px}
+.herramientas li a:hover{border-color:#000}
 .herramientas li a:hover h3{text-decoration:underline;text-underline-offset:.2em}
 .herramientas :focus-visible{outline-color:#b3201a}
-@media(min-width:760px){.herramientas li a{grid-template-columns:1fr 1.5fr;align-items:baseline}}
+/* El primer recuadro ocupa dos huecos para que la cuadrícula quede completa. */
+@media(min-width:640px){
+  .herramientas ul{grid-template-columns:repeat(2,1fr);gap:16px}
+  .herramientas li:first-child{grid-column:span 2}
+  .herramientas li a{grid-template-columns:1fr;gap:8px;padding:26px}
+  .herramientas li img{grid-row:auto;width:56px;height:56px;margin-bottom:18px}
+}
+@media(min-width:900px){.herramientas ul{grid-template-columns:repeat(3,1fr)}}
+@media(min-width:1160px){#herramientas ul{grid-template-columns:repeat(4,1fr)}}
 @media(min-width:900px){.herramientas .cabeza{grid-template-columns:1.25fr 1fr;align-items:end;gap:64px}}
 /* Índice de herramientas/ */
 .indice{padding:clamp(48px,7vw,104px) 0 var(--aire)}
@@ -196,6 +205,7 @@ figcaption{padding:12px 16px;font-size:.875rem;line-height:1.5;color:var(--plata
 .indice section{margin-top:clamp(48px,6vw,80px)}
 .indice h2{font-size:clamp(1.5rem,2.4vw,2rem);line-height:1.15;letter-spacing:-.03em}
 .indice section ul{margin-top:20px}
+@media(min-width:900px){.indice li:first-child:nth-last-child(3){grid-column:auto}}
 
 /* 7. Detalle */
 .detalle table{width:100%;border-collapse:collapse;margin-top:clamp(40px,5vw,64px)}
